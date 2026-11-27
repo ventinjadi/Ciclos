@@ -1,16 +1,16 @@
 {
-  "name": "Ciclos · Meu ciclo",
-  "short_name": "Ciclos",
+  "name": "Pêndulo · Meu ciclo",
+  "short_name": "Pêndulo",
   "id": "./",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#10141b",
-  "theme_color": "#112630",
+  "background_color": "#101925",
+  "theme_color": "#172437",
   "lang": "pt-BR",
   "icons": [
     {
-      "src": "./icon.svg",
+      "src": "./icon.svg?v=pendulo1",
       "sizes": "any",
       "type": "image/svg+xml",
       "purpose": "any"
